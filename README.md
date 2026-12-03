@@ -6,3 +6,4 @@ The paper conducted a machine learning–based analysis to
 
 # Repository Structure
 Batter_ID_decoding_analysis
+├── data
