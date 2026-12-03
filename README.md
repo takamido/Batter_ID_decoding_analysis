@@ -6,6 +6,7 @@ The paper conducted a machine learning–based analysis to
 
 # Repository Structure
 Batter_ID_decoding_analysis
+
 ├── Analysis1.ipynb &nbsp;&nbsp;&nbsp; Data for
 
 ├── Analysis2.ipynb &nbsp;&nbsp;&nbsp; Data for
@@ -19,3 +20,12 @@ Batter_ID_decoding_analysis
 ├── SI ── track &nbsp;&nbsp;&nbsp; Data for
 
 ├── README.md &nbsp;&nbsp;&nbsp; This file
+
+# Installation
+This project is designed to be run in xxx environment.
+
+# Requirements
+・numpy (1.26.4)
+
+# Citation
+[1] coming soon
