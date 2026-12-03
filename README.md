@@ -7,19 +7,19 @@ The paper conducted a machine learning–based analysis to
 # Repository Structure
 Batter_ID_decoding_analysis
 
-├── Analysis1.ipynb &nbsp;&nbsp;&nbsp; Data for
+├─ Analysis1.ipynb &nbsp;&nbsp;&nbsp; Data for
 
-├── Analysis2.ipynb &nbsp;&nbsp;&nbsp; Data for
+├─ Analysis2.ipynb &nbsp;&nbsp;&nbsp; Data for
 
-├── dataset ── mat &nbsp;&nbsp;&nbsp; Data for
+├─ dataset ─ mat &nbsp;&nbsp;&nbsp; Data for
 
-├── dataset ── track &nbsp;&nbsp;&nbsp; Data for
+├─ dataset ─ track &nbsp;&nbsp;&nbsp; Data for
 
-├── results ── track &nbsp;&nbsp;&nbsp; Data for
+├─ results ─ track &nbsp;&nbsp;&nbsp; Data for
 
-├── SI ── track &nbsp;&nbsp;&nbsp; Data for
+├─ SI ─ track &nbsp;&nbsp;&nbsp; Data for
 
-├── README.md &nbsp;&nbsp;&nbsp; This file
+├─ README.md &nbsp;&nbsp;&nbsp; This file
 
 # Installation
 This project is designed to be run in xxx environment.
