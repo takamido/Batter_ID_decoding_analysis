@@ -9,7 +9,9 @@ The following sections describe the data and code included in this repository an
 # Repository Structure
 Batter_ID_decoding_analysis
 
-├─ Analysis1.ipynb &nbsp;&nbsp;&nbsp; Code for Analysis 1
+├─ Analysis1.ipynb
+
+:Code for Analysis 1
 
 ├─ Analysis2.ipynb &nbsp;&nbsp;&nbsp; Code for Analysis 2
 
